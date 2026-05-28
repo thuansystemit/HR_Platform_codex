@@ -1,0 +1,17 @@
+.DS_Store
+
+# Java / Maven
+target/
+backend/target/
+
+# Runtime data
+runtime/
+backend/runtime/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+

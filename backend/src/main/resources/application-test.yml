@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:hr_platform_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  data:
+    redis:
+      repositories:
+        enabled: false
+
+hr-platform:
+  storage:
+    root-path: ./target/test-storage
+  redis:
+    streams:
+      parser-jobs: cv-parser-jobs-test
+      parser-failed-jobs: cv-parser-failed-jobs-test
+      parser-consumer-group: cv-parser-workers-test
